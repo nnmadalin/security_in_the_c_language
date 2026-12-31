@@ -5,9 +5,6 @@ on:
   push:
     branches:
       - main
-    paths:
-      - '**.md'
-      - '**/*.md'
 
   workflow_dispatch:
 
@@ -20,12 +17,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
           node-version: 24
 
@@ -34,8 +31,7 @@ jobs:
         with:
           LANG: en
           FILES: |-
-            README.md
             **/*.md
           COMMIT: true
           PUSH: true
-          INCREMENTAL: true
+          INCREMENTAL: false
