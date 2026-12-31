@@ -1,0 +1,41 @@
+
+name: Translate Markdown to English
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.md'
+      - '**/*.md'
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Translate Romanian to English
+        uses: ikhsan3adi/markdown-translator@v3
+        with:
+          LANG: en
+          FILES: |-
+            README.md
+            docs/**/*.md
+          COMMIT: true
+          PUSH: true
+          INCREMENTAL: true
