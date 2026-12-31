@@ -2,8 +2,6 @@
 
 [Romanian](./README.md) | [English](./README.EN.md)
 
-This repository is an educational resource about memory exploitation and protection in C/Linux programs. The materials are organized into modules with theoretical explanations, diagrams, and practical labs.
-
 ## Table of Contents and Repository Structure
 
 ```text

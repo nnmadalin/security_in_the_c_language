@@ -2,7 +2,6 @@
 
 [Română](./README.md) | [English](./README.EN.md)
 
-Acest depozit este o resursă educațională despre exploatarea și protejarea memoriei în programele C/Linux. Materialele sunt organizate în module, cu explicații teoretice, diagrame și laboratoare practice.
 
 ## Cuprins și structura depozitului
 
